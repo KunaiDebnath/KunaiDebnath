@@ -98,7 +98,7 @@ A React-based game supporting both local and online multiplayer gameplay.
 - Developed online multiplayer functionality.
 
 **Tech:** React.js, JavaScript
-🔗 [Live Demo](tictactoekunai.vercel.app/)
+🔗 [Live Demo](https://tictactoekunai.vercel.app)
 
 ---
 
